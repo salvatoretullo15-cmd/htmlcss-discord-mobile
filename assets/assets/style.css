@@ -4,12 +4,76 @@
     box-sizing: border-box;
 }
 
-body{
+.container{
     max-width: 512px;
+    margin: 0 auto;
     padding: 0 auto;
+    text-align: center;
+    background-color: #191d7b;
 }
 
 img{
     max-width: 100%;
     max-height: 100%;
+}
+
+video{
+    max-width: 100%;
+    max-height: 100%;
+    border-radius: 10%;
+    margin-top: 5%;
+    margin-bottom: 5%;
+}
+
+main{
+
+    p{
+        color: white;
+        padding-top: 20px;
+        padding-bottom: 20px;
+    }
+    
+    h1{
+        color:white;
+        margin-top: 5rem;
+    }
+    
+    button{
+        border-radius: 10px;
+        margin-bottom: 10px;
+    }
+    
+    .download{
+        padding: 10px;
+        padding-left: 4rem;
+        padding-right: 4rem;
+    }
+    
+    .discord{
+        background-color: #5d64d1;
+        color: white;
+        padding: 10px;
+        padding-left: 3rem;
+        padding-right: 3rem;
+        border: none;
+    }
+}
+
+.card{
+    width: 90%;
+    max-width: 400px;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 25px;
+    background-color: #5d64d1;
+    color: white;
+    text-align: left;
+
+    .card-title{
+        padding: 10px 10px 10px 10px;
+    }
+    
+    .card-text{
+        padding:10px 10px 10px 10px;
+    }
 }
