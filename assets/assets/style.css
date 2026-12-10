@@ -44,25 +44,24 @@ main{
         font-family: sigmar;
     }
     
-    button{
+    a{
+        background-color: white;
+        text-decoration: none;
+        padding: 0.5em 1em;
         border-radius: 10px;
-        margin-bottom: 10px;
+        display: block;
+        margin-bottom: 1em;
+        width: 70%;
+        margin: 0 auto;
     }
-    
     .download{
-        padding: 10px;
-        padding-left: 6rem;
-        padding-right: 6rem;
-        border: none;
+        margin-bottom: 15px;
     }
     
     .discord{
         background-color: #5d64d1;
         color: white;
-        padding: 10px;
-        padding-left: 5rem;
-        padding-right: 5rem;
-        border: none;
+        
     }
 }
 
